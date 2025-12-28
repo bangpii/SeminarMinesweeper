@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Absensi Seminar Game Minisweeper</title>
+
+    <!-- icon -->
+    <link rel="icon" href="/public/image copy.png">
+
+    <!-- Google Font: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tailwind Config (Dipisah) -->
+    <script src="js/tailwind-config.js"></script>
+</head>
+
+<body class="font-poppins w-screen h-screen overflow-hidden relative">
+
+    <!-- BACKGROUND IMAGE -->
+    <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('public/image.png');">
+    </div>
+
+    <!-- BLUR + DARK OVERLAY -->
+    <div class="absolute inset-0 backdrop-blur-md bg-black/50"></div>
+
+    <!-- CONTENT -->
+    <div class="relative z-10 flex h-full w-full items-center justify-center px-4">
+
+        <div class="flex flex-col items-center">
+
+            <!-- QR SUPER BESAR -->
+            <div class="bg-white p-6 md:p-10 rounded-3xl border-4 border-black shadow-[0_30px_60px_rgba(0,0,0,0.7)]">
+
+                <img class="w-72 h-72 sm:w-80 sm:h-80 md:w-[420px] md:h-[420px] lg:w-[500px] lg:h-[500px]" src="https://api.qrserver.com/v1/create-qr-code/?size=600x600&data=https://docs.google.com/forms/d/e/1FAIpQLSe1GppU3nWmzuBvgfYIntb6npQ3fkRjCiDFzmDBRUEGWjNUuw/viewform?usp=publish-editor" alt="QR Code Absensi">
+            </div>
+
+            <!-- Caption -->
+            <p class="mt-6 text-white text-lg md:text-xl font-semibold drop-shadow-lg">
+                Scan Absensinya ya Gaes!
+            </p>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
